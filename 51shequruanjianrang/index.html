@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51社区软件_智慧社区管理平台_物业数字化解决方案</title>
+<meta name="description" content="51社区软件是面向物业与社区运营者的智慧社区管理平台，提供门禁访客、报修巡检、收费缴费、公告与业主服务模块，助力社区数字化转型。">
+<meta name="keywords" content="51社区软件,智慧社区管理平台,社区管理系统,物业管理软件,社区数字化">
+<meta name="author" content="51社区软件">
+<meta property="og:title" content="51社区软件_智慧社区管理平台_物业数字化解决方案">
+<meta property="og:description" content="51社区软件为物业公司与社区运营者提供门禁访客、报修巡检、收费缴费、公告通知等一体化智慧社区管理能力。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f5f8b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#14425f;
+  --brand-light:#4c9ac9;
+  --accent:#e8792b;
+  --accent-soft:#fdece1;
+  --ink:#1c2733;
+  --ink-2:#495a68;
+  --ink-3:#7b8a97;
+  --line:#dfe7ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(20,66,95,.10);
+  --shadow-lg:0 16px 44px rgba(20,66,95,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;
+  font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem)}
+h3{font-size:clamp(1.08rem,2vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(48px,6vw,84px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:#e6f1f8;border-radius:999px;padding:.28em 1em;margin-bottom:.9em;font-weight:700;
+}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;padding:10px 0;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;color:var(--brand-dark);white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 36px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.5px;box-shadow:0 4px 12px rgba(31,95,139,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);border:0;color:#fff;
+  width:42px;height:38px;border-radius:10px;font-size:1.15rem;cursor:pointer;line-height:1;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;align-items:center}
+.nav a{
+  display:block;padding:8px 13px;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6f1f8;color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(125deg,#14425f 0%,#1f5f8b 48%,#3f8cbd 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,121,43,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,54px);align-items:center;padding:clamp(52px,7vw,96px) 0}
+.hero h1{color:#fff;margin-bottom:.45em}
+.hero h1 span{color:#ffd0ab}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbeaf5;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4em}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:.72em 1.5em;border-radius:11px;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,121,43,.38)}
+.btn-primary:hover{background:#d76a1c}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,36px);margin-top:2.2em;padding-top:1.4em;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div{min-width:110px}
+.hero-stats b{display:block;font-size:clamp(1.35rem,2.6vw,1.75rem);color:#ffd0ab;line-height:1.2}
+.hero-stats span{font-size:.86rem;color:#c9dff0}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  border-radius:20px;padding:14px;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.84rem;color:#d6e7f4;padding:10px 6px 2px;text-align:center}
+
+/* Feature cards */
+.grid{display:grid;gap:clamp(16px,2.2vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd8e9}
+.card h3{margin-bottom:.4em;color:var(--brand-dark)}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem}
+.icon-chip{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:.85em;
+  background:linear-gradient(135deg,#e6f1f8,#d3e7f4);color:var(--brand);font-size:1.25rem;font-weight:800;
+}
+
+/* Modules interactive */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45em 1.15em;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,95,139,.3)}
+.search-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+.search-row input{
+  flex:1 1 240px;min-width:200px;padding:.68em 1em;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-row input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(76,154,201,.22)}
+.search-count{font-size:.86rem;color:var(--ink-3)}
+.module-card{display:flex;flex-direction:column;gap:10px;position:relative}
+.module-card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--accent-soft);color:#b95a13;border-radius:6px;padding:.2em .7em;
+}
+.module-card ul{margin:.3em 0 0;padding-left:1.1em;color:var(--ink-2);font-size:.9rem}
+.module-card li{margin-bottom:.2em}
+.module-card .meta{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:6px;background:#f2f7fb;border:1px solid var(--line);
+  border-radius:999px;padding:.32em .85em;font-size:.84rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:#fdece1;border-color:#f3b98d;color:#b95a13}
+.fav-btn.faved{background:#e6f1f8;border-color:#a9cde2;color:var(--brand-dark)}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:42px 16px;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;font-size:.95rem;
+}
+
+/* Workflow */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 20px 20px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-16px;left:20px;background:var(--brand);color:#fff;
+  font-size:.85rem;font-weight:800;padding:.32em .75em;border-radius:9px;box-shadow:0 5px 14px rgba(31,95,139,.32);
+}
+.step h3{font-size:1.05rem;margin-bottom:.35em}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Band */
+.band{background:linear-gradient(115deg,#eaf3f9,#f7fbfe);border-block:1px solid var(--line)}
+.band-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,50px);align-items:center}
+.band ul{padding-left:1.15em;color:var(--ink-2);margin:0 0 1.2em}
+.band li{margin-bottom:.4em}
+.figure-frame{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff}
+.figure-frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+/* Cases */
+.case-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.case-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.case-body{padding:clamp(16px,2.2vw,24px);display:flex;flex-direction:column;gap:8px;flex:1}
+.case-body .who{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.case-body p{color:var(--ink-2);font-size:.93rem;margin-bottom:0}
+.case-metrics{display:flex;gap:18px;margin-top:6px;padding-top:10px;border-top:1px solid var(--line)}
+.case-metrics b{display:block;color:var(--brand-dark);font-size:1.05rem}
+.case-metrics span{font-size:.78rem;color:var(--ink-3)}
+
+/* FAQ */
+.faq-list{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);padding:16px 52px 16px 20px;cursor:pointer;position:relative;
+}
+.faq-q:hover{background:#f4fafd}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;font-weight:400;color:var(--brand);transition:transform .22s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:18px}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* CTA / contact */
+.cta{
+  border-radius:24px;padding:clamp(26px,4vw,46px);color:#fff;
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#2f7fae);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,44px);align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta::after{content:"";position:absolute;right:-60px;bottom:-70px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.08)}
+.cta h2{color:#fff}
+.cta p{color:#d9e9f4;margin-bottom:1.1em}
+.form-card{
+  position:relative;z-index:2;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px;
+}
+.form-card label{font-size:.84rem;color:#dbeaf5;font-weight:600}
+.form-card input,.form-card select{
+  width:100%;padding:.66em .9em;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.92);color:var(--ink);font-size:.94rem;font-family:inherit;
+}
+.form-card input:focus,.form-card select:focus{outline:none;box-shadow:0 0 0 3px rgba(255,208,171,.55)}
+.form-note{font-size:.78rem;color:#cfe2ef;margin:0}
+.form-msg{font-size:.88rem;font-weight:700;color:#ffd0ab;min-height:1.4em}
+
+/* Footer */
+.site-footer{background:#12324a;color:#c4d7e6;padding:clamp(40px,5vw,64px) 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer p{font-size:.9rem;color:#a9c2d5}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4em}
+.site-footer a{color:#c4d7e6;font-size:.9rem}
+.site-footer a:hover{color:#ffd0ab}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#8fa9bd}
+
+/* Toast + top button */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,26px);z-index:99;
+  background:var(--brand-dark);color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;z-index:80;width:46px;height:46px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+  .hero-card{max-width:640px}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-inner{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:520px}
+  .nav ul{flex-direction:column;align-items:stretch;padding:8px 12px 14px;gap:2px}
+  .nav a{padding:11px 14px;font-size:1rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:16px}
+  #toTop{right:14px;bottom:16px}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51社区软件首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51社区软件</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#modules">功能模块</a></li>
+        <li><a href="#workflow">实施方案</a></li>
+        <li><a href="#cases">客户案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约演示</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>51社区软件：让社区管理更省心的<span>智慧社区管理平台</span></h1>
+        <p class="lead">51社区软件为住宅小区、商办楼宇与园区运营方打造一体化社区管理系统。从门禁访客登记到报修巡检派单，从物业收费缴费到公告通知推送，物业数字化解决方案把分散在表格、微信群和纸质台账中的日常工作，收拢到一个可查、可管、可追溯的工作台上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约产品演示</a>
+          <a class="btn btn-ghost" href="#modules">查看功能模块</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,860+</b><span>已接入小区与楼宇</span></div>
+          <div><b>96.4%</b><span>工单按期闭环率</span></div>
+          <div><b>7×12</b><span>实施与运维支持</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="51社区软件服务的城市社区住宅楼宇外景" loading="eager" width="900" height="675">
+        <figcaption>51社区软件为社区与楼宇提供统一的数字化运营工作台</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="capability">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why 51社区软件</span>
+        <h2>为什么社区运营者选择 51社区软件</h2>
+        <p>社区管理的难点从来不是没有系统，而是系统之间彼此割裂：门禁一套、收费一套、工单又一套。51社区软件把人员档案、房屋资产、设备设施与运营数据放进同一条主线，让物业公司、业委会与社区运营团队看到同一份实时账本。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">户</div>
+          <h3>一户一档，数据不断层</h3>
+          <p>业主、租户、车辆、宠物、装修备案全部挂在房屋档案下，人员变更时历史记录自动留存。新员工接手小区当天即可查清任意一套房屋的往来业务，不必再翻找前任留下的纸质登记本。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">单</div>
+          <h3>工单全链路可视化</h3>
+          <p>报修、保洁、绿化、巡检、投诉统一进入工单池，按园区、楼栋和工种自动分派。每个节点记录处理人、到场时间与现场照片，超时未处理的工单会自动升级提醒，让服务时效不再依赖口头催促。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">费</div>
+          <h3>收费结算清晰对账</h3>
+          <p>物业费、车位费、水电公摊与临停费用按周期自动生成账单，支持线上缴费与线下收银双通道。财务可一键导出应收实收台账，收缴率、欠费明细和催缴记录同屏呈现，月度结算时间明显压缩。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">巡</div>
+          <h3>巡检打卡可追溯</h3>
+          <p>为消防通道、电梯机房、水泵房等关键点位配置巡检路线与周期，巡检员扫码签到并上传现场情况。漏检、异常与整改结果自动汇总到设备档案，帮助设备管理部门提前发现隐患。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">告</div>
+          <h3>公告通知精准触达</h3>
+          <p>停水停电、电梯检修、社区活动等内容可按楼栋定向推送，已读未读状态一目了然。重要通知可叠加短信提醒，避免因信息未读导致投诉；历史公告按时间归档，随时可查可追溯。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">数</div>
+          <h3>运营数据一眼看懂</h3>
+          <p>工单响应时长、收费收缴率、投诉热点、设备故障频次等指标自动生成报表，管理者无需手工汇总。51社区软件用可视化看板呈现社区运行状态，为物业服务改进与预算调整提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="modules" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">功能模块</span>
+        <h2>51社区软件的功能模块一览</h2>
+        <p>可按模块组合采购，也可整套上线。以下模块以标签筛选与关键词搜索方式呈现，点击标签查看对应方向的社区管理系统能力，搜索框支持实时过滤，便于物业公司快速判断适配范围。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="moduleSearch" placeholder="搜索模块，例如：访客、停车、收费、巡检" aria-label="搜索社区软件功能模块">
+        <span class="search-count" id="searchCount" aria-live="polite"></span>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="功能模块分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部模块</button>
+        <button class="chip" data-filter="safety" role="tab" aria-selected="false">安防通行</button>
+        <button class="chip" data-filter="service" role="tab" aria-selected="false">服务工单</button>
+        <button class="chip" data-filter="finance" role="tab" aria-selected="false">财务收费</button>
+        <button class="chip" data-filter="ops" role="tab" aria-selected="false">运营分析</button>
+      </div>
+
+      <div class="grid g3" id="moduleGrid">
+
+        <article class="card module-card" data-cat="safety" data-keywords="门禁 人脸 刷卡 出入 通行">
+          <span class="tag">安防通行</span>
+          <h3>智能门禁与通行管理</h3>
+          <p>支持人脸、刷卡、二维码与远程开门多种方式，住户信息与门禁权限自动同步。</p>
+          <ul>
+            <li>临时密码与访客码限时有效</li>
+            <li>出入记录按楼栋检索</li>
+            <li>离职保洁人员权限一键回收</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">128</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="safety" data-keywords="访客 预约 登记 登记码">
+          <span class="tag">安防通行</span>
+          <h3>访客预约与登记</h3>
+          <p>业主在手机端提交访客信息，门岗核验后放行，来访事由与车辆信息一并留档。</p>
+          <ul>
+            <li>访客预约时段自定义</li>
+            <li>门岗扫码快速核销</li>
+            <li>异常访客名单本地保存</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">94</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="safety" data-keywords="停车 车位 车牌 车辆">
+          <span class="tag">安防通行</span>
+          <h3>车辆与停车管理</h3>
+          <p>固定车位、月租车与临停车分级管理，车牌识别生效后自动计费并关联月卡有效期。</p>
+          <ul>
+            <li>车位使用情况实时查看</li>
+            <li>月卡到期自动提醒续费</li>
+            <li>临停收入日结对账</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">156</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="service" data-keywords="报修 工单 派单 投诉">
+          <span class="tag">服务工单</span>
+          <h3>报修与投诉工单</h3>
+          <p>业主提交报修后自动生成工单，按工种派发至维修班组，处理进度对业主实时可见。</p>
+          <ul>
+            <li>工单分级与超时升级</li>
+            <li>现场照片与签字回传</li>
+            <li>满意度评价自动统计</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">203</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="service" data-keywords="巡检 设备 机房 消防">
+          <span class="tag">服务工单</span>
+          <h3>设备巡检与保养</h3>
+          <p>为电梯、水泵、消防设施建立设备台账，按周期生成巡检任务并记录异常与整改。</p>
+          <ul>
+            <li>扫码签到与定位校验</li>
+            <li>漏检自动推送提醒</li>
+            <li>保养记录长期归档</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">87</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="service" data-keywords="公告 通知 推送 已读">
+          <span class="tag">服务工单</span>
+          <h3>社区公告与通知</h3>
+          <p>按楼栋定向发布停水停电、检修与活动通知，附带已读统计与历史归档。</p>
+          <ul>
+            <li>重要通知叠加短信</li>
+            <li>公告模板批量复用</li>
+            <li>已读率随发随看</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">71</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="finance" data-keywords="物业费 缴费 账单 催缴">
+          <span class="tag">财务收费</span>
+          <h3>物业收费与缴费</h3>
+          <p>物业费、水电公摊、车位费按周期自动出账，支持线上缴费与线下收银并轨。</p>
+          <ul>
+            <li>应收实收自动对账</li>
+            <li>欠费名单与催缴记录</li>
+            <li>电子票据集中管理</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">241</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="finance" data-keywords="账目 财务 报表 预算">
+          <span class="tag">财务收费</span>
+          <h3>经营账目与预算管理</h3>
+          <p>按项目、月份统计收支流水，物业公司可对照预算查看差异并追溯明细单据。</p>
+          <ul>
+            <li>多项目合并报表</li>
+            <li>费用科目自定义</li>
+            <li>报表一键导出</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">63</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-cat="ops" data-keywords="数据 看板 报表 运营">
+          <span class="tag">运营分析</span>
+          <h3>运营数据看板</h3>
+          <p>工单时效、收缴率、投诉热点、设备故障等指标自动汇总，形成社区运行全景视图。</p>
+          <ul>
+            <li>关键指标趋势对比</li>
+            <li>异常波动自动标注</li>
+            <li>管理层移动端查看</li>
+          </ul>
+          <div class="meta">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 点赞 <span class="count">112</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="emptyState" hidden>没有匹配的模块，试着换个关键词，例如“访客”“收费”“巡检”，或点击“全部模块”。</div>
+    </div>
+  </section>
+
+  <section class="section band" id="workflow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">实施路径</span>
+        <h2>51社区软件的落地节奏</h2>
+        <p>智慧社区管理平台的价值取决于能否顺畅嵌入既有工作流程。51社区软件采用“数据先行、模块渐进、培训跟进”的实施方式，通常四周左右可完成一个中型小区的上线。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求梳理与数据准备</h3>
+          <p>与物业团队逐条确认业务流程，梳理房屋、业主、车辆与设备台账，明确哪些纸质台账需要迁入系统，避免上线后重复录入。</p>
+        </article>
+        <article class="step">
+          <h3>系统配置与权限搭建</h3>
+          <p>配置项目组织、岗位角色与审批节点，设置收费科目与工单分派规则，让不同岗位只看到与自身职责相关的内容。</p>
+        </article>
+        <article class="step">
+          <h3>分模块试运行</h3>
+          <p>先上线门禁与报修等高频模块，在一个楼栋范围内试运行并收集反馈，确认稳定后再扩展到收费与设备管理。</p>
+        </article>
+        <article class="step">
+          <h3>培训上线与持续优化</h3>
+          <p>为前台、工程、财务与管理者分批培训，上线后按月复盘工单时效与收缴数据，持续调整分派规则与提醒策略。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap band-inner">
+      <div>
+        <span class="eyebrow">适用场景</span>
+        <h2>不同业态下的社区数字化选择</h2>
+        <p>51社区软件同时服务住宅小区、商办楼宇和产业园区，三种业态在人员流动、收费结构与服务要求上差异明显，因此平台在基础档案之上提供了可裁剪的模块组合。</p>
+        <ul>
+          <li><strong>住宅小区：</strong>重点在访客登记、报修响应与物业费收缴，通过业主端提升服务透明度。</li>
+          <li><strong>商办楼宇：</strong>侧重通行效率、租户变更与公共能耗核算，需要与门禁与电梯系统对接。</li>
+          <li><strong>产业园区：</strong>对设备巡检、消防点位和企业服务要求更高，可通过巡检路线与设备台账实现闭环管理。</li>
+          <li><strong>存量老小区：</strong>可从临停收费与工单模块起步，用较低改造成本完成基础线上化。</li>
+        </ul>
+        <a class="btn btn-solid" href="#contact">获取适配方案</a>
+      </div>
+      <div class="figure-frame">
+        <img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&w=900&q=70" alt="社区管理人员使用51社区软件查看工单与设备巡检数据" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">客户案例</span>
+        <h2>物业伙伴在用的 51社区软件</h2>
+        <p>以下案例来自不同规模的物业企业与社区运营团队，展示了社区管理系统在降本、提速与服务体验上的具体改变。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card case-card">
+          <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=700&q=70" alt="使用51社区软件的住宅小区楼栋与绿化景观" loading="lazy" width="700" height="394">
+          <div class="case-body">
+            <span class="who">华东 · 某大型住宅社区</span>
+            <h3>报修平均响应从两小时缩短到二十五分钟</h3>
+            <p>该社区原有三个物业班组各自接单，业主重复来电的情况较多。上线 51社区软件后，报修统一进入工单池并按工种自动派单，业主端可实时看到处理进度，重复催单明显减少。</p>
+            <div class="case-metrics">
+              <div><b>-78%</b><span>重复催单</span></div>
+              <div><b>96%</b><span>工单闭环率</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="card case-card">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="商办楼宇使用51社区软件进行访客与通行管理" loading="lazy" width="700" height="394">
+          <div class="case-body">
+            <span class="who">华南 · 商办写字楼</span>
+            <h3>访客通行与租户变更流程全面线上化</h3>
+            <p>楼宇内租户流动频繁，原有纸质登记难以追溯。采用 51社区软件的访客预约与租户档案模块后，门岗核验效率提升，租户退租时门禁权限可批量回收，安保交接更顺畅。</p>
+            <div class="case-metrics">
+              <div><b>3.2 倍</b><span>通行核验效率</span></div>
+              <div><b>100%</b><span>权限回收率</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="card case-card">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=70" alt="产业园设备巡检人员在51社区软件中记录巡检结果" loading="lazy" width="700" height="394">
+          <div class="case-body">
+            <span class="who">华中 · 制造产业园区</span>
+            <h3>设备巡检由纸质签到转为扫码留痕</h3>
+            <p>园区消防与配电点位数量多，原有巡检表分散在多个班组。通过 51社区软件的巡检路线与设备台账功能，漏检会自动提醒，整改记录可追溯到具体人员与时间。</p>
+            <div class="case-metrics">
+              <div><b>0 漏检</b><span>连续六个月</span></div>
+              <div><b>-40%</b><span>台账整理工时</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区运营观察</span>
+        <h2>关于社区管理系统选型的几点经验</h2>
+        <p>在多年服务物业客户的过程中，51社区软件团队总结了几个高频疑问，供正在评估物业管理软件的团队参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>先解决高频小事，再谈全面数字化</h3>
+          <p>访客登记慢、报修找不到人、通知发不进群里，这些琐碎问题最消耗一线精力，也最容易在短期内看到改善。把这些高频场景先线上化，团队对系统的信任度会迅速建立，后续推进收费与设备模块的阻力自然下降。</p>
+        </article>
+        <article class="card">
+          <h3>数据治理比功能的数量更重要</h3>
+          <p>一套社区管理系统能否长期用下去，关键在于房屋、业主与设备档案是否准确。上线前花两周做一次彻底的台账梳理，往往比上线后再补数据省力得多；档案干净了，报表和提醒才有意义。</p>
+        </article>
+        <article class="card">
+          <h3>移动端优先，兼顾一线使用习惯</h3>
+          <p>保洁、维修与安保人员大多在移动状态中作业，51社区软件把工单接单、扫码巡检和现场拍照都放在移动端完成，减少回办公室补录的环节，才能让数据在发生的那一刻被记录。</p>
+        </article>
+        <article class="card">
+          <h3>让业主看得见，服务才留得住</h3>
+          <p>业主端展示工单进度、账单明细与公告通知，减少了大量重复询问。透明并不意味着压力，反而是物业公司展示专业度的窗口，也是续签与口碑积累的基础。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 51社区软件的常见疑问</h2>
+        <p>点击问题即可展开查看解答，若仍有疑问可在下方预约演示时一并沟通。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51社区软件适合多大规模的社区或楼宇？</button>
+          <div class="faq-a"><p>51社区软件按项目授权，单项目从两百户的小型社区到上万户的综合社区均可使用，也支持物业公司跨项目统一管理。规模较小的社区可从智慧社区管理平台的基础模块起步，随着管理需要逐步增加权限与工单体系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">已有门禁和停车设备，能否与 51社区软件对接？</button>
+          <div class="faq-a"><p>可以。51社区软件提供标准接口，能够与主流的门禁控制器、车牌识别道闸进行数据对接，实现人员权限同步与车辆通行记录回流。对接前需要确认设备厂商与协议类型，实施团队会先做一轮现场兼容性评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">上线需要多长时间，是否影响日常服务？</button>
+          <div class="faq-a"><p>中型小区通常在四周内完成上线：第一周梳理数据，第二周配置与权限搭建，第三周试运行，第四周培训与正式切换。试运行会先在一个楼栋或一个班组内开展，原有流程并行保留一段时间，不会打乱当天的服务安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">业主数据与收费信息如何保障安全？</button>
+          <div class="faq-a"><p>51社区软件按岗位分配数据权限，前台、财务与管理者看到的信息范围不同；所有敏感操作留有日志，支持按人员与时间检索。数据传输采用加密通道，收费金额与电子票据信息独立存储，并支持定期备份。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后续费用如何计算，有没有隐性收费？</button>
+          <div class="faq-a"><p>51社区软件按项目数量与所选模块组合报价，实施、培训与系统升级包含在方案内。硬件设备与第三方短信、电子发票等外部服务按实际用量单独结算，报价单中会列明每一项，便于物业公司做年度预算。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>预约 51社区软件演示</h2>
+          <p>留下社区的基本信息，我们会安排顾问在 1 个工作日内联系，结合楼栋规模、现有设备与团队配置，给出一份可落地的物业数字化解决方案建议。</p>
+          <p>演示内容覆盖门禁访客、报修巡检、收费缴费与运营看板，并可针对您关注的功能模块做重点展开。</p>
+        </div>
+        <form class="form-card" id="demoForm" novalidate>
+          <div>
+            <label for="name">联系人</label>
+            <input id="name" name="name" type="text" placeholder="例如：王经理" autocomplete="name">
+          </div>
+          <div>
+            <label for="phone">联系电话</label>
+            <input id="phone" name="phone" type="tel" placeholder="用于回电确认演示时间" autocomplete="tel">
+          </div>
+          <div>
+            <label for="scale">社区规模</label>
+            <select id="scale" name="scale">
+              <option value="小型社区（200-500户）">小型社区（200-500户）</option>
+              <option value="中型社区（500-2000户）">中型社区（500-2000户）</option>
+              <option value="大型社区（2000户以上）">大型社区（2000户以上）</option>
+              <option value="商办楼宇或园区">商办楼宇或园区</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-note">提交即表示同意我们通过所留电话与您沟通产品事宜。</p>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51社区软件</h4>
+        <p>51社区软件是面向物业公司与社区运营团队的智慧社区管理平台，提供门禁访客、报修巡检、收费缴费、公告通知与运营看板等社区管理系统能力，助力社区数字化转型稳定推进。</p>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <ul>
+          <li><a href="#capability">门禁与通行管理</a></li>
+          <li><a href="#modules">报修与巡检工单</a></li>
+          <li><a href="#modules">物业收费与缴费</a></li>
+          <li><a href="#modules">运营数据看板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#workflow">实施流程</a></li>
+          <li><a href="#cases">客户案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约演示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#contact">方案咨询</a></li>
+          <li><a href="#contact">上线培训</a></li>
+          <li><a href="#contact">系统升级</a></li>
+          <li><a href="#contact">运维支持</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51社区软件 · 智慧社区管理平台</span>
+      <span>物业管理软件 · 社区管理系统 · 物业数字化解决方案</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function syncNav(){
+    var pos=window.scrollY+120,current=sections[0];
+    sections.forEach(function(s){ if(s && s.offsetTop<=pos) current=s; });
+    navLinks.forEach(function(a){
+      var active=a.getAttribute('href')==='#'+(current?current.id:'');
+      a.classList.toggle('active',active);
+    });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+
+  /* Toast 提示 */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var grid=document.getElementById('moduleGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.module-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var searchInput=document.getElementById('moduleSearch');
+  var countEl=document.getElementById('searchCount');
+  var emptyState=document.getElementById('emptyState');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    countEl.textContent='当前显示 '+visible+' / '+cards.length+' 个模块';
+    emptyState.hidden=visible!==0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-selected','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('[data-like]');
+    if(likeBtn){
+      var count=likeBtn.querySelector('.count');
+      var liked=likeBtn.classList.toggle('liked');
+      var n=parseInt(count.textContent,10);
+      count.textContent=liked?n+1:n-1;
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      likeBtn.firstChild.nodeValue=liked?'👍 已赞 ':'👍 点赞 ';
+      return;
+    }
+    var favBtn=e.target.closest('[data-fav]');
+    if(favBtn){
+      var faved=favBtn.classList.toggle('faved');
+      favBtn.setAttribute('aria-pressed',faved?'true':'false');
+      favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+      showToast(faved?'已加入收藏，可在我的收藏中查看':'已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  /* 预约表单反馈 */
+  var form=document.getElementById('demoForm');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nameEl=document.getElementById('name');
+    var phoneEl=document.getElementById('phone');
+    var name=nameEl.value.trim();
+    var phone=phoneEl.value.trim();
+    if(!name){ formMsg.textContent='请填写联系人姓名。'; nameEl.focus(); return; }
+    if(!/^1\d{10}$|^0\d{2,3}-?\d{7,8}$/.test(phone)){
+      formMsg.textContent='请填写正确的联系电话，便于顾问回电。';
+      phoneEl.focus();
+      return;
+    }
+    formMsg.textContent=name+'，预约已收到，顾问将在 1 个工作日内与您联系。';
+    form.reset();
+    showToast('预约提交成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"51社区软件",
+      "description":"51社区软件是面向物业公司与社区运营者的智慧社区管理平台，提供门禁访客、报修巡检、收费缴费、公告通知与运营看板等能力。",
+      "url":"https://www.example.com/",
+      "logo":"https://www.example.com/logo.png",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"WebSite",
+      "name":"51社区软件",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"51社区软件官方网站，介绍智慧社区管理平台、社区管理系统与物业管理软件解决方案。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"51社区软件适合多大规模的社区或楼宇？",
+          "acceptedAnswer":{"@type":"Answer","text":"51社区软件按项目授权，单项目从两百户的小型社区到上万户的综合社区均可使用，也支持物业公司跨项目统一管理。"}
+        },
+        {
+          "@type":"Question",
+          "name":"已有门禁和停车设备，能否与 51社区软件对接？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。51社区软件提供标准接口，能够与主流门禁控制器、车牌识别道闸进行数据对接。"}
+        },
+        {
+          "@type":"Question",
+          "name":"上线需要多长时间，是否影响日常服务？",
+          "acceptedAnswer":{"@type":"Answer","text":"中型小区通常在四周内完成上线，试运行阶段会先在一个楼栋或一个班组内开展，原有流程并行保留。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
