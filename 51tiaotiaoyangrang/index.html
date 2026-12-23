@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51跳跳羊_儿童蹦床乐园_亲子运动空间</title>
+<meta name="description" content="51跳跳羊是专注儿童蹦床与亲子运动的连锁乐园品牌，提供安全蹦床、趣味闯关、专业教练课程与亲子活动，让孩子在弹跳中快乐成长。">
+<meta name="keywords" content="51跳跳羊,跳跳羊蹦床乐园,儿童蹦床馆,亲子运动空间">
+<meta name="theme-color" content="#1f6ff5">
+<link rel="canonical" href="https://www.51jiaotiaoyang.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51跳跳羊",
+  "alternateName": "51跳跳羊儿童蹦床乐园",
+  "url": "https://www.51jiaotiaoyang.com/",
+  "description": "51跳跳羊是专注儿童蹦床与亲子运动的连锁乐园品牌，提供安全蹦床、趣味闯关、专业教练课程与亲子活动。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "浦东新区亲子运动中心三层"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-051-5151",
+    "contactType": "customer service",
+    "availableLanguage": "Chinese"
+  },
+  "sameAs": [
+    "https://weibo.com/jiaotiaoyang",
+    "https://www.douyin.com/jiaotiaoyang"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51跳跳羊",
+  "url": "https://www.51jiaotiaoyang.com/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6ff5;
+  --brand-dark:#1248a8;
+  --brand-soft:#e7f0ff;
+  --accent:#ff8a3d;
+  --accent-soft:#fff1e6;
+  --green:#21b573;
+  --ink:#17233a;
+  --ink-2:#3d4c66;
+  --muted:#6b7a94;
+  --line:#dfe6f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(23,35,58,.09);
+  --shadow-lg:0 18px 44px rgba(23,35,58,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.35rem);
+  letter-spacing:.5px;color:var(--brand-dark);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:40px;height:40px;flex:0 0 40px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#4d96ff 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,245,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;
+  padding:.55rem 1.1rem!important;border-radius:999px!important;
+  box-shadow:0 6px 18px rgba(31,111,245,.3);
+  transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,111,245,.4)}
+.hamburger{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;place-items:center;
+}
+.hamburger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.hamburger span+span{margin-top:4px}
+.hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.hamburger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 6%,rgba(255,138,61,.2),transparent 60%),
+    linear-gradient(160deg,#eaf2ff 0%,#f7fbff 55%,#ffffff 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 60%;height:380px;
+  background:radial-gradient(circle,rgba(31,111,245,.16),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;letter-spacing:.6px;
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(1.85rem,5vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.34em;background:rgba(255,138,61,.32);z-index:-1;border-radius:4px}
+.hero p{color:var(--ink-2);margin:0 0 1.6rem;font-size:clamp(.98rem,1.8vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 26px rgba(31,111,245,.34)}
+.btn-primary:hover{background:var(--brand-dark);box-shadow:0 14px 30px rgba(31,111,245,.42)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid #c9dcff}
+.btn-ghost:hover{background:var(--brand-soft);border-color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem)}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:clamp(1.3rem,3.4vw,1.8rem);color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+  border:6px solid #fff;
+}
+.float-card{
+  position:absolute;left:-8%;bottom:8%;
+  background:#fff;border-radius:16px;padding:.85rem 1.05rem;
+  box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.7rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);
+  border:1px solid var(--line);
+  animation:bob 3.6s ease-in-out infinite;
+}
+.float-card .dot{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);display:grid;place-items:center;font-size:1.1rem}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:760px;margin:0 auto clamp(1.6rem,3.6vw,2.6rem);text-align:center}
+.sec-head h2{
+  font-size:clamp(1.45rem,3.6vw,2.1rem);margin:0 0 .7rem;letter-spacing:-.4px;
+}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.tag-line{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* Cards grid */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+  height:100%;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c5daff}
+.card .ico{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  font-size:1.45rem;margin-bottom:.95rem;background:var(--brand-soft);
+}
+.card h3{font-size:1.08rem;margin:0 0 .55rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .meta{margin-top:auto;padding-top:1rem;font-size:.83rem;color:var(--muted)}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  padding:.5rem 1.05rem;border-radius:999px;background:#fff;border:1.5px solid var(--line);
+  font-size:.9rem;font-weight:700;color:var(--ink-2);transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,245,.3)}
+
+/* Course cards */
+.course-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;
+}
+.course-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.course-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.course-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.course-body h3{margin:0 0 .5rem;font-size:1.06rem}
+.course-body p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem;flex:1}
+.course-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.price{font-weight:800;color:var(--accent);font-size:1.02rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:700;
+  color:var(--muted);padding:.35rem .75rem;border-radius:999px;background:var(--bg);
+  border:1px solid var(--line);transition:.22s;
+}
+.like-btn:hover{color:var(--brand);border-color:var(--brand)}
+.like-btn.liked{background:var(--brand-soft);color:var(--brand-dark);border-color:#b9d2ff}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* News / timeline */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.4rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;
+  align-items:start;transition:box-shadow .26s,border-color .26s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c5daff}
+.news-date{
+  background:var(--brand-soft);color:var(--brand-dark);border-radius:12px;
+  padding:.55rem .8rem;text-align:center;font-weight:800;font-size:.85rem;line-height:1.3;
+  min-width:74px;
+}
+.news-date span{display:block;font-size:1.25rem}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+.news-actions{display:flex;flex-direction:column;gap:.5rem;align-items:flex-end}
+.icon-btn{
+  width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;font-size:.95rem;transition:.22s;color:var(--muted);
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.icon-btn.saved{background:var(--accent-soft);border-color:#ffcda6;color:#d26312}
+.news-body{min-width:0}
+.news-more{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:var(--ink-2);font-size:.9rem}
+.news-more.open{display:block}
+
+/* Coach */
+.coach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.coach{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  text-align:center;padding:1.5rem 1.1rem;transition:transform .28s,box-shadow .28s;
+}
+.coach:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.coach img{
+  width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .85rem;
+  border:3px solid var(--brand-soft);
+}
+.coach h3{margin:0 0 .2rem;font-size:1.02rem}
+.coach .role{color:var(--brand);font-size:.85rem;font-weight:700;margin-bottom:.55rem;display:block}
+.coach p{font-size:.88rem;color:var(--ink-2);margin:0 0 .9rem}
+.link-btn{font-size:.86rem;font-weight:800;color:var(--brand-dark)}
+.link-btn:hover{color:var(--accent)}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.85rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.25rem;text-align:left;font-weight:700;font-size:.98rem;transition:.22s;
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.faq-q .plus{font-size:1.25rem;color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q{background:var(--brand-soft);color:var(--brand-dark)}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.25rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.25rem 1.15rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#4d96ff);
+  color:#fff;border-radius:26px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+  background:rgba(255,255,255,.12);right:-90px;top:-120px;
+}
+.cta-band h2{margin:0 0 .8rem;font-size:clamp(1.4rem,3.4vw,2rem);color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.96rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;position:relative;z-index:1}
+.cta-form input{
+  flex:1;min-width:190px;padding:.85rem 1.1rem;border-radius:999px;border:none;
+  font-size:.94rem;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.form-msg{margin-top:.7rem;font-size:.86rem;color:#ffe3cd;min-height:1.3em}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.8rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;z-index:99;box-shadow:var(--shadow-lg);
+  transition:transform .35s cubic-bezier(.22,1,.36,1);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,58,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.8rem;box-shadow:var(--shadow-lg);animation:pop .28s ease;
+  max-height:86vh;overflow:auto;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .7rem;font-size:1.2rem}
+.modal p{margin:0 0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.modal-close{margin-top:1.2rem;width:100%;justify-content:center}
+
+/* Footer */
+.site-footer{background:#0f1c33;color:#c3d0e6;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer a{color:#c3d0e6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.55rem}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#9fb0cc}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.84rem;color:#8fa2c0;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(31,111,245,.4);opacity:0;transform:translateY(14px);
+  pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .float-card{left:auto;right:4%;bottom:-14px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .coach-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .hamburger{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:.6rem 5vw 1rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;opacity:0;visibility:hidden;
+    transition:max-height .32s ease,opacity .25s,padding .25s;
+  }
+  .nav-links.open{max-height:420px;opacity:1;visibility:visible}
+  .nav-links a{padding:.75rem .6rem}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .grid-3,.grid-2,.coach-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:auto 1fr;gap:.85rem}
+  .news-actions{grid-column:2;flex-direction:row;align-items:center;justify-content:flex-start}
+  .hero-stats{gap:1.1rem}
+  .hero h1 em::after{bottom:.02em}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .float-card{font-size:.78rem;padding:.65rem .85rem;right:0}
+  .btn{padding:.72rem 1.2rem;font-size:.92rem}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="51跳跳羊首页">
+      <span class="logo-mark" aria-hidden="true">跳</span>
+      51跳跳羊
+    </a>
+    <nav aria-label="主导航">
+      <button class="hamburger" id="hamburger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#courses">蹦床课程</a></li>
+        <li><a href="#news">乐园资讯</a></li>
+        <li><a href="#coaches">教练团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">儿童蹦床 · 亲子运动 · 快乐成长</span>
+        <h1>51跳跳羊，让每一次<em>跳跃</em>都成为成长的动力</h1>
+        <p>51跳跳羊深耕儿童蹦床运动场景，把安全、趣味与科学训练融进每一座乐园。从自由蹦床、互动闯关到专业体能启蒙，我们为 3—12 岁孩子打造可反复到访的亲子运动空间，让家长看得放心，孩子玩得尽兴。</p>
+        <div class="hero-actions">
+          <a href="#courses" class="btn btn-primary">查看蹦床课程</a>
+          <a href="#contact" class="btn btn-ghost">预约免费体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>42座</b><span>城市乐园门店</span></div>
+          <div><b>18万+</b><span>累计小会员</span></div>
+          <div><b>4.8分</b><span>家长口碑评分</span></div>
+          <div><b>100%</b><span>软垫防护覆盖</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?auto=format&fit=crop&w=1000&q=70"
+             alt="小朋友在51跳跳羊蹦床乐园的蓝色蹦床上开心跳跃" width="1000" height="750" loading="eager">
+        <div class="float-card">
+          <span class="dot" aria-hidden="true">🛡️</span>
+          全程软垫防护 · 每日三次消毒
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">About Jiaotiao Yang</span>
+        <h2>关于 51跳跳羊：从一块蹦床开始的家庭运动计划</h2>
+        <p>我们相信，孩子的专注力、协调性与勇气，可以在一次次腾空中被悄悄建立。51跳跳羊用十年时间，把蹦床从游乐设施升级为有课程体系的运动场景。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>分区式乐园设计</h3>
+          <p>低龄软包区、自由蹦床区、海绵池区与闯关赛道分区独立，动线清晰，避免交叉碰撞。每个区域都有独立看护教练值守，家长可就近陪玩或休憩。</p>
+          <div class="meta">适合 3—6 岁 · 7—12 岁分龄玩法</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔬</div>
+          <h3>科学蹦床训练体系</h3>
+          <p>课程按「热身—弹跳控制—空中姿态—落地缓冲」四段结构推进，帮助孩子理解身体重心与节奏，改善少儿动作协调，同时培养规则意识与团队配合。</p>
+          <div class="meta">8 级进阶 · 每 12 课时评估一次</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>亲子共同参与</h3>
+          <p>蹦床不是「把孩子送进去」的生意。51跳跳羊设置亲子弹跳区与双人闯关项目，让父母一起完成动作挑战，在互动中建立更轻松的亲子沟通方式。</p>
+          <div class="meta">周末亲子专场 · 每月主题赛事</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>安全标准看得见</h3>
+          <p>蹦面每周张力检测、弹簧护垫每日点位巡检、海绵池深度与颗粒清洁按表记录，并把巡检结果公示在乐园入口，让安全从承诺变成可查的流程。</p>
+          <div class="meta">巡检值班台账 · 现场可查</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎈</div>
+          <h3>主题化活动体验</h3>
+          <p>围绕季节与节日策划弹跳挑战赛、亲子接力赛与成长礼活动，把课程学到的动作融入游戏，让坚持练习变得更有期待，也更愿意反复回到运动场。</p>
+          <div class="meta">4 季主题 · 全年不间断</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>会员成长档案</h3>
+          <p>会员可在小程序查看孩子的课程记录、动作评估与阶段徽章，教练按档案调整训练重点。51跳跳羊希望每个孩子都有属于自己的成长轨迹。</p>
+          <div class="meta">课程记录 · 评估报告 · 成长徽章</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses with filter -->
+  <section id="courses" style="background:linear-gradient(180deg,#ffffff,#f2f7ff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Programs</span>
+        <h2>蹦床课程与主题项目</h2>
+        <p>按年龄与目标选择项目，点击标签可筛选。以下价格为首课时体验价，实际以门店公布为准。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="课程标签筛选">
+        <button class="chip active" data-filter="all">全部项目</button>
+        <button class="chip" data-filter="kid">幼儿启蒙</button>
+        <button class="chip" data-filter="skill">弹跳技巧</button>
+        <button class="chip" data-filter="family">亲子互动</button>
+        <button class="chip" data-filter="event">主题赛事</button>
+      </div>
+      <div class="grid grid-3" id="courseGrid">
+        <article class="course-card" data-tag="kid">
+          <img src="https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?auto=format&fit=crop&w=700&q=70"
+               alt="幼儿在51跳跳羊软包区练习基础弹跳，教练在旁保护" width="700" height="440" loading="lazy">
+          <div class="course-body">
+            <h3>小羊跃跃 · 幼儿启蒙班</h3>
+            <p>面向 3—5 岁，从站稳、下蹲到小幅离地弹跳，训练身体控制与听指令能力，全程软包区域进行。</p>
+            <div class="course-foot">
+              <span class="price">¥99 起 / 节</span>
+              <button class="like-btn" data-like="0"><span aria-hidden="true">♥</span> <span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="course-card" data-tag="skill">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70"
+               alt="教练指导孩子在海绵池旁做落地缓冲练习" width="700" height="440" loading="lazy">
+          <div class="course-body">
+            <h3>腾空进阶 · 弹跳技巧班</h3>
+            <p>面向 6—12 岁，学习收腿跳、坐弹、转体与海绵池入池，逐步建立空中姿态感知与落地稳定性。</p>
+            <div class="course-foot">
+              <span class="price">¥139 起 / 节</span>
+              <button class="like-btn" data-like="1"><span aria-hidden="true">♥</span> <span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="course-card" data-tag="family">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=70"
+               alt="家长与孩子在51跳跳羊亲子弹跳区共同完成跳跃挑战" width="700" height="440" loading="lazy">
+          <div class="course-body">
+            <h3>亲子弹跳 · 双人挑战</h3>
+            <p>父母与孩子同场完成同步跳跃与接力闯关，节奏轻快，适合零基础家庭在周末一起活动起来。</p>
+            <div class="course-foot">
+              <span class="price">¥168 起 / 组</span>
+              <button class="like-btn" data-like="2"><span aria-hidden="true">♥</span> <span class="count">154</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="course-card" data-tag="event">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=700&q=70"
+               alt="51跳跳羊乐园内举办的儿童蹦床挑战赛现场，孩子们排队上场" width="700" height="440" loading="lazy">
+          <div class="course-body">
+            <h3>小羊杯 · 月度弹跳赛</h3>
+            <p>以课程动作为比赛内容，分龄分组计时挑战，重在参与与动作完成度，完赛即得成长徽章。</p>
+            <div class="course-foot">
+              <span class="price">会员免费参加</span>
+              <button class="like-btn" data-like="3"><span aria-hidden="true">♥</span> <span class="count">211</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="course-card" data-tag="kid">
+          <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=700&q=70"
+               alt="小朋友在51跳跳羊蹦床上做趣味平衡小游戏" width="700" height="440" loading="lazy">
+          <div class="course-body">
+            <h3>节奏小游戏 · 感统弹跳</h3>
+            <p>把蹦床弹跳结合口令、颜色识别与平衡游戏，帮助幼儿在玩中提升专注与身体协调能力。</p>
+            <div class="course-foot">
+              <span class="price">¥109 起 / 节</span>
+              <button class="like-btn" data-like="4"><span aria-hidden="true">♥</span> <span class="count">77</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="course-card" data-tag="skill">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=70"
+               alt="体能训练区的孩子在教练带领下完成热身跳与拉伸" width="700" height="440" loading="lazy">
+          <div class="course-body">
+            <h3>弹跳体能 · 成长营</h3>
+            <p>结合弹跳、跑跳与核心稳定的综合体能课，帮助久坐的孩子提升耐力与动作模式，适合寒假与暑假集中训练。</p>
+            <div class="course-foot">
+              <span class="price">¥128 起 / 节</span>
+              <button class="like-btn" data-like="5"><span aria-hidden="true">♥</span> <span class="count">89</span></button>
+            </div>
+          </div>
+        </article>
+        <div class="empty-tip" id="emptyTip" hidden>暂无匹配项目，试试其他标签或预约门店体验。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Latest</span>
+        <h2>乐园资讯与活动动态</h2>
+        <p>了解 51跳跳羊门店更新、赛事安排与课程调整，收藏你感兴趣的内容，方便回头查看。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12月<span>03</span></div>
+          <div class="news-body">
+            <h3>2026 冬季「暖冬弹跳节」正式开启报名</h3>
+            <p>面向 4—12 岁会员的暖冬弹跳节开放报名，设亲子接力、海绵池挑战与弹跳接力三项内容，分六场次进行。活动期间，门店同步开放新的室内暖风系统。</p>
+            <div class="news-more">活动报名统一在小程序「活动」页面完成，每场限 40 组家庭。赛事不设淘汰环节，所有完成挑战的孩子都能获得冬季限定徽章。现场设有亲子休息区，供家长在看台附近等候与拍照。</div>
+            <button class="link-btn" data-toggle="news">展开详情</button>
+          </div>
+          <div class="news-actions">
+            <button class="icon-btn save-btn" aria-label="收藏暖冬弹跳节资讯" title="收藏">☆</button>
+            <span class="news-date" style="padding:.22rem .55rem;font-size:.74rem;min-width:0;background:var(--accent-soft);color:#d26312">热门</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<span>21</span></div>
+          <div class="news-body">
+            <h3>华东片区新增两家 51跳跳羊亲子运动空间</h3>
+            <p>两家新门店均采用低龄软包区与自由蹦床区分层布局，并把落地缓冲垫加宽到 60 厘米，入口处新增安全巡检公示墙，家长可随时查看当日记录。</p>
+            <div class="news-more">新店试运营期为四周，期间推出的体验课以教练带练为主，重点讲解站位、下蹲与落地动作。会员跨店通用，原有课程积分与成长档案同步迁移，无需重复登记。</div>
+            <button class="link-btn" data-toggle="news">展开详情</button>
+          </div>
+          <div class="news-actions">
+            <button class="icon-btn save-btn" aria-label="收藏新店资讯" title="收藏">☆</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<span>08</span></div>
+          <div class="news-body">
+            <h3>课程升级：弹跳技巧班新增空中姿态评估</h3>
+            <p>自 11 月起，蹦床技巧课程在每 12 课时结束后加入空中姿态评估，教练会记录孩子起跳角度、收腿幅度与落地重心，并给出下一阶段练习建议。</p>
+            <div class="news-more">评估表可在会员成长档案中查看，家长可以对照前后两期数据了解变化。评估只作为训练参考，不作为选拔或淘汰依据，教练会结合孩子意愿调整难度。</div>
+            <button class="link-btn" data-toggle="news">展开详情</button>
+          </div>
+          <div class="news-actions">
+            <button class="icon-btn save-btn" aria-label="收藏课程升级资讯" title="收藏">☆</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10月<span>26</span></div>
+          <div class="news-body">
+            <h3>亲子话题：为什么要让孩子坚持一项弹跳运动</h3>
+            <p>弹跳动作在一次次重复中建立节奏感，对孩子的下肢力量、空间判断与情绪调节都有帮助。51跳跳羊的教练建议，家长不必追求动作难度，先陪孩子养成规律到场的习惯。</p>
+            <div class="news-more">多数孩子在最初几节课会经历紧张到放松的过渡，教练通常会先安排低强度游戏，让孩子熟悉蹦面回弹。家长在场边等待时保持轻松表情，比不断提醒动作标准更有帮助。</div>
+            <button class="link-btn" data-toggle="news">展开详情</button>
+          </div>
+          <div class="news-actions">
+            <button class="icon-btn save-btn" aria-label="收藏亲子话题文章" title="收藏">☆</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coaches -->
+  <section id="coaches" style="background:linear-gradient(180deg,#f2f7ff,#ffffff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Coaches</span>
+        <h2>教练团队与教学理念</h2>
+        <p>51跳跳羊的教练均接受儿童沟通、动作保护与应急处理培训，课堂上以鼓励为主，尊重每个孩子的节奏。</p>
+      </div>
+      <div class="coach-grid">
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70"
+               alt="51跳跳羊幼儿启蒙教练林老师头像" width="300" height="300" loading="lazy">
+          <h3>林晓彤</h3>
+          <span class="role">幼儿启蒙主教</span>
+          <p>从事幼儿运动教学八年，擅长用游戏化方式建立孩子对蹦床的兴趣与规则感。</p>
+          <button class="link-btn" data-coach="林晓彤|幼儿启蒙主教|八年幼儿运动教学经验，负责 51跳跳羊低龄段课程研发。课堂上以游戏与节奏训练为主，注重孩子的安全感与表达意愿。带领团队完成了《低龄蹦床安全指引》的内部培训手册。">查看简介</button>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70"
+               alt="51跳跳羊弹跳技巧教练陈老师头像" width="300" height="300" loading="lazy">
+          <h3>陈启明</h3>
+          <span class="role">弹跳技巧主教</span>
+          <p>专注空中姿态与落地缓冲训练，擅长把复杂动作拆成孩子听得懂的小步骤。</p>
+          <button class="link-btn" data-coach="陈启明|弹跳技巧主教|长期负责 51跳跳羊进阶课程与教练考核，参与搭建弹跳动作分级评估框架。主张先稳后快，反对过度追求难度，强调落地安全与身体控制。">查看简介</button>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70"
+               alt="51跳跳羊亲子课程教练周老师头像" width="300" height="300" loading="lazy">
+          <h3>周静语</h3>
+          <span class="role">亲子互动主教</span>
+          <p>负责亲子双人课程与主题赛事策划，让家长真正走进孩子的运动现场。</p>
+          <button class="link-btn" data-coach="周静语|亲子互动主教|负责亲子弹跳课与月度弹跳赛的执行设计，关注家长与孩子之间的配合体验，鼓励家长放下指导心态、以同伴身份参与。">查看简介</button>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70"
+               alt="51跳跳羊安全巡检负责人吴老师头像" width="300" height="300" loading="lazy">
+          <h3>吴少霆</h3>
+          <span class="role">安全与场地负责人</span>
+          <p>牵头巡检制度与应急预案，每周核对蹦面张力与护垫点位记录。</p>
+          <button class="link-btn" data-coach="吴少霆|安全与场地负责人|负责 51跳跳羊门店安全巡检制度、设备维护计划与员工应急演练，推动巡检结果在乐园入口公开，让家长可以随时查阅。">查看简介</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2>家长常见问题</h2>
+        <p>关于蹦床安全、着装、年龄与预约，我们把最常被问到的问题集中在这里，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子几岁可以开始在 51跳跳羊玩蹦床？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>3 岁起可在软包启蒙区由家长或教练陪伴参与；5 岁以上可视动作掌握情况进入自由蹦床区。低龄孩子建议优先选择启蒙班，先建立对弹跳高度和回弹节奏的适应，再逐步接触进阶动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蹦床乐园对孩子安全吗，有哪些防护举措？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>51跳跳羊在蹦面周边铺设护垫、海绵池与缓冲落地带，入口公示每日巡检记录。教练值守时负责动作保护与秩序维护，入园需穿防滑袜并摘除尖锐配饰。家长可在陪玩区近距离照看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">体验课如何预约，需要提前多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过本页预约表单或门店小程序选择时段。工作日建议提前一天预约，周末与节假日建议提前 2—3 天，因为亲子场与启蒙班名额有限。到店前请预留十分钟办理入园与着装。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次来需要准备什么装备？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议穿着贴身透气的运动服，避免裙装与带绳帽衫；园内提供可购买的防滑袜。长发建议扎起，项链、手表与硬质发饰需暂时取下。水杯与换洗衣物可放在储物柜中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家长可以进去一起玩吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。51跳跳羊设置亲子弹跳区，家长可在亲子场次与孩子一同参与。亲子课程由教练带练，提供从热身到闯关的完整流程；自由玩乐时段则按门店现场规定安排人数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员课程卡能跨店使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>品牌内同城门店支持跨店上课，成长档案与课后评估记录同步。若需跨城市使用，请提前在门店前台登记开卡信息，我们会协助核对剩余课时与可预约班次。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>预约一次 51跳跳羊免费体验</h2>
+          <p>留下联系方式，门店顾问会在两小时内与您确认时段。我们也可以为孩子推荐合适的启蒙或技巧课程，先体验再决定更踏实。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="bookForm" novalidate>
+            <input type="tel" id="phone" name="phone" placeholder="请输入手机号" aria-label="手机号" required>
+            <button type="submit" class="btn btn-ghost">立即预约</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">跳</span>51跳跳羊</div>
+        <p>51跳跳羊是专注儿童蹦床与亲子运动的连锁乐园品牌，用安全、科学的运动场景陪伴孩子成长。欢迎家庭、幼儿园与社区伙伴与我们联系合作。</p>
+      </div>
+      <div>
+        <h4>乐园导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#courses">蹦床课程</a></li>
+          <li><a href="#news">乐园资讯</a></li>
+          <li><a href="#coaches">教练团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>家长服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约体验</a></li>
+          <li><a href="#courses">课程价格</a></li>
+          <li><a href="#about">安全标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>服务热线：400-051-5151</p>
+        <p>合作邮箱：hello@51jiaotiaoyang.com</p>
+        <p>门店地址：上海市浦东新区亲子运动中心三层</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51跳跳羊 儿童蹦床乐园 版权所有</span>
+      <span>快乐跳跃 · 安全守护 · 陪伴成长</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">教练简介</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var hamburger = document.getElementById('hamburger');
+  var navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    hamburger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- Course filter ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#courseGrid .course-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (filter === 'all' || card.getAttribute('data-tag') === filter);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.hidden = shown > 0;
+    });
+  });
+
+  /* ---------- Like buttons ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已为该项目点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- Save / favorite ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★' : '☆';
+      btn.style.color = saved ? '#d26312' : '';
+      showToast(saved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- News expand ---------- */
+  document.querySelectorAll('[data-toggle="news"]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var body = btn.closest('.news-body');
+      var more = body.querySelector('.news-more');
+      var open = more.classList.toggle('open');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  /* ---------- Coach modal ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('[data-coach]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-coach').split('|');
+      modalTitle.textContent = parts[0] + ' · ' + parts[1];
+      modalBody.textContent = parts[2];
+      mask.classList.add('open');
+      modalClose.focus();
+    });
+  });
+  function closeModal(){ mask.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Booking form ---------- */
+  var form = document.getElementById('bookForm');
+  var phone = document.getElementById('phone');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = phone.value.trim();
+    if(!/^1[3-9]\d{9}$/.test(val)){
+      formMsg.textContent = '请输入正确的 11 位手机号码，例如 13800000000。';
+      formMsg.style.color = '#ffd7c2';
+      phone.focus();
+      return;
+    }
+    formMsg.textContent = '预约成功！门店顾问会尽快与您联系确认时段。';
+    formMsg.style.color = '#c9ffe5';
+    showToast('51跳跳羊免费体验预约已提交');
+    phone.value = '';
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
